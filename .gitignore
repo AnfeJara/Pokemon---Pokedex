@@ -1,0 +1,26 @@
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+*.iml
+
+# Android
+android/.gradle/
+android/local.properties
+android/captures/
+*.apk
+*.aab
+
+# iOS
+ios/Pods/
+ios/.symlinks/
+
+# IDE
+.idea/
+*.log
+
+# Firebase
+google-services.json
+GoogleService-Info.plist
